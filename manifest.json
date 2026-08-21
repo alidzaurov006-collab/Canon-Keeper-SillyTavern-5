@@ -1,0 +1,12 @@
+{
+  "display_name": "Canon Guardian",
+  "loading_order": 95,
+  "requires": [],
+  "optional": [],
+  "js": "index.js",
+  "css": "style.css",
+  "author": "OpenAI",
+  "version": "1.0.1",
+  "homePage": "https://github.com/SillyTavern/SillyTavern",
+  "auto_update": false
+}

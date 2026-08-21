@@ -1,0 +1,61 @@
+<div class="canon_guardian_settings">
+  <div class="inline-drawer">
+    <div class="inline-drawer-toggle inline-drawer-header">
+      <b>Canon Guardian</b>
+      <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+    </div>
+    <div class="inline-drawer-content">
+      <div class="canon-guardian-settings-grid">
+        <label class="checkbox_label">
+          <input id="cg_enabled" type="checkbox" />
+          <span>Включено</span>
+        </label>
+        <label class="checkbox_label">
+          <input id="cg_auto_scan" type="checkbox" />
+          <span>Проверять новые сообщения автоматически</span>
+        </label>
+        <label class="checkbox_label">
+          <input id="cg_web_enabled" type="checkbox" />
+          <span>Использовать веб-поиск</span>
+        </label>
+        <label class="checkbox_label">
+          <input id="cg_inject" type="checkbox" />
+          <span>Вставлять канон в каждый запрос</span>
+        </label>
+        <label>Провайдер веб-поиска
+          <select id="cg_web_provider" class="text_pole">
+            <option value="auto">Авто (штатный Web Search → SearXNG)</option>
+            <option value="searxng">SearXNG</option>
+            <option value="st-websearch">Штатный Web Search</option>
+          </select>
+        </label>
+        <label>SearXNG URL
+          <input id="cg_searxng_url" class="text_pole" type="text" placeholder="http://localhost:8080" />
+        </label>
+        <label>LLM URL (OpenAI-compatible)
+          <input id="cg_llm_url" class="text_pole" type="text" placeholder="http://localhost:11434/v1/chat/completions" />
+        </label>
+        <label>LLM model
+          <input id="cg_llm_model" class="text_pole" type="text" placeholder="qwen2.5:7b" />
+        </label>
+        <label>API key
+          <input id="cg_llm_key" class="text_pole" type="password" placeholder="необязательно" />
+        </label>
+        <label>Макс. событий в контексте
+          <input id="cg_max_events" class="text_pole" type="number" min="4" max="40" step="1" />
+        </label>
+        <label>Макс. символов канона
+          <input id="cg_max_chars" class="text_pole" type="number" min="1000" max="24000" step="500" />
+        </label>
+      </div>
+      <div class="canon-guardian-actions">
+        <div id="cg_settings_scan" class="menu_button menu_button_icon"><i class="fa-solid fa-wand-magic-sparkles"></i>Сканировать текущий чат</div>
+        <div id="cg_settings_export" class="menu_button menu_button_icon"><i class="fa-solid fa-file-export"></i>Экспорт канона</div>
+        <div id="cg_settings_reset" class="menu_button menu_button_icon"><i class="fa-solid fa-trash"></i>Сбросить канон</div>
+      </div>
+      <div class="canon-guardian-hint">
+        Веб-поиск можно дать через штатное расширение Web Search или через SearXNG. Для глубокого анализа нужен любой OpenAI-compatible endpoint.
+      </div>
+    </div>
+  </div>
+</div>
